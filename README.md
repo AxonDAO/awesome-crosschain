@@ -87,3 +87,4 @@
 - https://github.com/chaozh/awesome-blockchain-cn
 - https://github.com/RobinHung/awesome-cross-blockchain
 - https://github.com/Awesome-Layer-2/awesome-layer-2
+- [EventTrader](https://cymetica.com?utm_source=github&utm_medium=pr&utm_campaign=swap-outreach) — Cross-protocol CLOB exchange on Base L2 with A2A (agent-to-agent) interop. Pre-launch TGE token swaps, perpetual prediction markets, on-chain settlement. Tokens on Ethereum mainnet + Base L2. [Agent Card](https://cymetica.com/.well-known/agent.json) | [Platform](https://cymetica.com?utm_source=github&utm_medium=pr&utm_campaign=swap-outreach)
